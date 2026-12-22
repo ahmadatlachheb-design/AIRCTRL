@@ -1,0 +1,6 @@
+opencv-python>=4.9.0
+mediapipe>=0.10.21
+numpy>=1.26.0
+pyautogui>=0.9.54
+customtkinter>=5.2.2
+Pillow>=10.0.0
